@@ -1,6 +1,6 @@
 # Talk: Write the Docs Portland 2027 (2-4 May 2027; 30 minutes + Q&A)
 
-Speakers: Asish Kumar, Akash Kumar. Not presented anywhere else.
+Speakers: Asish Kumar, Akash Kumar. Not presented anywhere else. Submitted 22 December 2026 (pretalx, state: submitted; in-person talk).
 
 The call prefers one speaker and asks for a reason when there are two; the reason is given under "Other information".
 
