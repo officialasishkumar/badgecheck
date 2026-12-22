@@ -1,0 +1,17 @@
+[project]
+name = "badgecheck"
+version = "0.1.0"
+description = "Do the badges in a README still say something? A checker and a census of the READMEs of the 50,000 most-starred repositories"
+requires-python = ">=3.9"
+dependencies = ["requests>=2.28"]
+license = {text = "MIT"}
+
+[project.scripts]
+badgecheck = "badgecheck.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

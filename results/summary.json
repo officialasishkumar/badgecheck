@@ -1,0 +1,935 @@
+{
+ "census": {
+  "repositories_asked": 50000,
+  "gone_or_unreadable": 0,
+  "no_readme_found": 526,
+  "readmes": 49474,
+  "readmes_with_a_badge": 30094,
+  "readmes_with_a_badge_pct": 60.8,
+  "badges": 203012,
+  "badges_per_readme": {
+   "median": 4.0,
+   "p90": 9,
+   "max": 5405
+  },
+  "readmes_with_more_than_50_badges": 216,
+  "services_by_readmes": [
+   [
+    "shields.io",
+    22784
+   ],
+   [
+    "GitHub Actions",
+    8877
+   ],
+   [
+    "other host",
+    3158
+   ],
+   [
+    "Travis CI (.org)",
+    2258
+   ],
+   [
+    "Star History",
+    2110
+   ],
+   [
+    "Codecov",
+    1907
+   ],
+   [
+    "Fury",
+    1234
+   ],
+   [
+    "Gitter",
+    1091
+   ],
+   [
+    "Trendshift",
+    959
+   ],
+   [
+    "Coveralls",
+    884
+   ],
+   [
+    "Go Report Card",
+    842
+   ],
+   [
+    "Read the Docs",
+    740
+   ],
+   [
+    "PePy",
+    647
+   ],
+   [
+    "RawGit",
+    625
+   ],
+   [
+    "Awesome",
+    586
+   ],
+   [
+    "badgen",
+    515
+   ],
+   [
+    "OpenSSF Best Practices",
+    502
+   ],
+   [
+    "file in a repository",
+    485
+   ],
+   [
+    "Colab",
+    450
+   ],
+   [
+    "GoDoc",
+    441
+   ],
+   [
+    "CircleCI",
+    426
+   ],
+   [
+    "pkg.go.dev",
+    424
+   ],
+   [
+    "AppVeyor",
+    414
+   ],
+   [
+    "Repology",
+    392
+   ],
+   [
+    "Open Collective",
+    339
+   ],
+   [
+    "OpenSSF Scorecard",
+    331
+   ],
+   [
+    "Discord",
+    330
+   ],
+   [
+    "DeepWiki",
+    311
+   ],
+   [
+    "Zenodo",
+    289
+   ],
+   [
+    "FOSSA",
+    279
+   ]
+  ],
+  "services_by_badges": [
+   [
+    "shields.io",
+    146282
+   ],
+   [
+    "GitHub Actions",
+    13573
+   ],
+   [
+    "badgen",
+    6291
+   ],
+   [
+    "other host",
+    5181
+   ],
+   [
+    "Glama",
+    3220
+   ],
+   [
+    "Travis CI (.org)",
+    2323
+   ],
+   [
+    "Star History",
+    2194
+   ],
+   [
+    "Codecov",
+    1964
+   ],
+   [
+    "Fury",
+    1488
+   ],
+   [
+    "Trendshift",
+    1233
+   ],
+   [
+    "Gitter",
+    1093
+   ],
+   [
+    "Coveralls",
+    904
+   ],
+   [
+    "RawGit",
+    868
+   ],
+   [
+    "Go Report Card",
+    846
+   ],
+   [
+    "Read the Docs",
+    782
+   ],
+   [
+    "file in a repository",
+    780
+   ],
+   [
+    "PePy",
+    755
+   ],
+   [
+    "Packagist (pugx)",
+    746
+   ],
+   [
+    "Awesome",
+    587
+   ],
+   [
+    "Open Collective",
+    566
+   ],
+   [
+    "Repology",
+    541
+   ],
+   [
+    "OpenSSF Best Practices",
+    509
+   ],
+   [
+    "Crowdin",
+    497
+   ],
+   [
+    "Colab",
+    450
+   ],
+   [
+    "CircleCI",
+    449
+   ],
+   [
+    "GoDoc",
+    446
+   ],
+   [
+    "AppVeyor",
+    445
+   ],
+   [
+    "pkg.go.dev",
+    440
+   ],
+   [
+    "SonarCloud",
+    438
+   ],
+   [
+    "FOSSA",
+    421
+   ]
+  ],
+  "distinct_services": 88,
+  "shields": {
+   "live": 91484,
+   "fixed_pictures": 54798,
+   "fixed_pictures_stating_a_live_fact": 218,
+   "readmes_with_one": 193,
+   "live_by_source": [
+    [
+     "github/stars",
+     29255
+    ],
+    [
+     "npm",
+     7463
+    ],
+    [
+     "github/license",
+     4437
+    ],
+    [
+     "github/last-commit",
+     4291
+    ],
+    [
+     "pypi",
+     4002
+    ],
+    [
+     "github/forks",
+     3610
+    ],
+    [
+     "github/v",
+     3038
+    ],
+    [
+     "nuget",
+     2992
+    ],
+    [
+     "github/actions",
+     2115
+    ],
+    [
+     "github/watchers",
+     1992
+    ],
+    [
+     "crates",
+     1873
+    ],
+    [
+     "discord",
+     1861
+    ],
+    [
+     "github/downloads",
+     1770
+    ],
+    [
+     "docker",
+     1467
+    ],
+    [
+     "twitter",
+     1466
+    ],
+    [
+     "github/issues",
+     1425
+    ],
+    [
+     "maven-central",
+     1250
+    ],
+    [
+     "github/release",
+     1183
+    ],
+    [
+     "endpoint",
+     1061
+    ],
+    [
+     "github/contributors",
+     969
+    ]
+   ]
+  },
+  "by_year_of_last_push": {
+   "2011": {
+    "READMEs": 1
+   },
+   "2012": {
+    "READMEs": 9
+   },
+   "2013": {
+    "READMEs": 9
+   },
+   "2014": {
+    "READMEs": 25,
+    "with a badge": 4
+   },
+   "2015": {
+    "READMEs": 66,
+    "with a badge": 12
+   },
+   "2016": {
+    "READMEs": 173,
+    "with a badge": 40
+   },
+   "2017": {
+    "READMEs": 350,
+    "with a badge": 106
+   },
+   "2018": {
+    "READMEs": 505,
+    "with a badge": 167
+   },
+   "2019": {
+    "READMEs": 617,
+    "with a badge": 205
+   },
+   "2020": {
+    "READMEs": 931,
+    "with a badge": 372
+   },
+   "2021": {
+    "READMEs": 1087,
+    "with a badge": 408
+   },
+   "2022": {
+    "READMEs": 1896,
+    "with a badge": 786
+   },
+   "2023": {
+    "READMEs": 3071,
+    "with a badge": 1417
+   },
+   "2024": {
+    "READMEs": 5116,
+    "with a badge": 2570
+   },
+   "2025": {
+    "READMEs": 3768,
+    "with a badge": 2041
+   },
+   "2026": {
+    "READMEs": 31850,
+    "with a badge": 21966
+   }
+  }
+ },
+ "requested": {
+  "readmes_sampled": 8000,
+  "of_readmes_with_1_to_50_badges": 29878,
+  "badges": 37890,
+  "distinct_urls": 39035,
+  "verdicts": {
+   "ok": 35428,
+   "says-nothing": 1132,
+   "gone": 545,
+   "unclear": 542,
+   "unreachable": 216,
+   "not-an-image": 27
+  },
+  "broken": 1920,
+  "broken_pct": 5.1,
+  "readmes_with_a_broken_badge": 1429,
+  "readmes_with_a_broken_badge_pct": 17.9,
+  "readmes_with_half_or_more_broken": 538,
+  "readmes_with_every_badge_broken": 240,
+  "by_year_of_last_push": {
+   "2023 to 2025": {
+    "READMEs": 1573,
+    "with a broken badge": 504,
+    "badges": 5893,
+    "broken badges": 710,
+    "with_a_broken_badge_pct": 32.0,
+    "broken_badges_pct": 12.0
+   },
+   "2026": {
+    "READMEs": 5859,
+    "with a broken badge": 640,
+    "badges": 30319,
+    "broken badges": 797,
+    "with_a_broken_badge_pct": 10.9,
+    "broken_badges_pct": 2.6
+   },
+   "2022 or earlier": {
+    "READMEs": 568,
+    "with a broken badge": 285,
+    "badges": 1678,
+    "broken badges": 413,
+    "with_a_broken_badge_pct": 50.2,
+    "broken_badges_pct": 24.6
+   }
+  },
+  "by_service": [
+   {
+    "service": "shields.io",
+    "requested": 25632,
+    "broken": 439,
+    "broken_pct": 1.7,
+    "says-nothing": 439
+   },
+   {
+    "service": "GitHub Actions",
+    "requested": 3416,
+    "broken": 105,
+    "broken_pct": 3.1,
+    "gone": 105
+   },
+   {
+    "service": "other host",
+    "requested": 1287,
+    "broken": 164,
+    "broken_pct": 12.7,
+    "unreachable": 73,
+    "gone": 72,
+    "not-an-image": 12,
+    "says-nothing": 7
+   },
+   {
+    "service": "Travis CI (.org)",
+    "requested": 599,
+    "broken": 530,
+    "broken_pct": 88.5,
+    "unreachable": 46,
+    "gone": 140,
+    "says-nothing": 344
+   },
+   {
+    "service": "Star History",
+    "requested": 559,
+    "broken": 0,
+    "broken_pct": 0.0
+   },
+   {
+    "service": "Codecov",
+    "requested": 514,
+    "broken": 28,
+    "broken_pct": 5.4,
+    "says-nothing": 28
+   },
+   {
+    "service": "Fury",
+    "requested": 394,
+    "broken": 0,
+    "broken_pct": 0.0
+   },
+   {
+    "service": "Trendshift",
+    "requested": 299,
+    "broken": 1,
+    "broken_pct": 0.3,
+    "gone": 1
+   },
+   {
+    "service": "badgen",
+    "requested": 295,
+    "broken": 6,
+    "broken_pct": 2.0,
+    "gone": 1,
+    "says-nothing": 5
+   },
+   {
+    "service": "Gitter",
+    "requested": 254,
+    "broken": 0,
+    "broken_pct": 0.0
+   },
+   {
+    "service": "Go Report Card",
+    "requested": 235,
+    "broken": 235,
+    "broken_pct": 100.0,
+    "says-nothing": 235
+   },
+   {
+    "service": "Read the Docs",
+    "requested": 211,
+    "broken": 1,
+    "broken_pct": 0.5,
+    "says-nothing": 1
+   },
+   {
+    "service": "Coveralls",
+    "requested": 210,
+    "broken": 11,
+    "broken_pct": 5.2,
+    "says-nothing": 11
+   },
+   {
+    "service": "PePy",
+    "requested": 200,
+    "broken": 0,
+    "broken_pct": 0.0
+   },
+   {
+    "service": "file in a repository",
+    "requested": 193,
+    "broken": 13,
+    "broken_pct": 6.7,
+    "gone": 13
+   },
+   {
+    "service": "RawGit",
+    "requested": 189,
+    "broken": 9,
+    "broken_pct": 4.8,
+    "gone": 9
+   },
+   {
+    "service": "Repology",
+    "requested": 171,
+    "broken": 0,
+    "broken_pct": 0.0
+   },
+   {
+    "service": "Packagist (pugx)",
+    "requested": 163,
+    "broken": 1,
+    "broken_pct": 0.6,
+    "says-nothing": 1
+   },
+   {
+    "service": "Colab",
+    "requested": 142,
+    "broken": 0,
+    "broken_pct": 0.0
+   },
+   {
+    "service": "Awesome",
+    "requested": 141,
+    "broken": 0,
+    "broken_pct": 0.0
+   },
+   {
+    "service": "SonarCloud",
+    "requested": 136,
+    "broken": 8,
+    "broken_pct": 5.9,
+    "says-nothing": 8
+   },
+   {
+    "service": "OpenSSF Best Practices",
+    "requested": 134,
+    "broken": 0,
+    "broken_pct": 0.0
+   },
+   {
+    "service": "pkg.go.dev",
+    "requested": 133,
+    "broken": 0,
+    "broken_pct": 0.0
+   },
+   {
+    "service": "GoDoc",
+    "requested": 129,
+    "broken": 0,
+    "broken_pct": 0.0
+   },
+   {
+    "service": "CircleCI",
+    "requested": 127,
+    "broken": 7,
+    "broken_pct": 5.5,
+    "gone": 7
+   },
+   {
+    "service": "Open Collective",
+    "requested": 125,
+    "broken": 1,
+    "broken_pct": 0.8,
+    "says-nothing": 1
+   },
+   {
+    "service": "Crowdin",
+    "requested": 113,
+    "broken": 0,
+    "broken_pct": 0.0
+   },
+   {
+    "service": "AppVeyor",
+    "requested": 111,
+    "broken": 21,
+    "broken_pct": 18.9,
+    "says-nothing": 21
+   },
+   {
+    "service": "OpenSSF Scorecard",
+    "requested": 93,
+    "broken": 2,
+    "broken_pct": 2.2,
+    "says-nothing": 2
+   },
+   {
+    "service": "FOSSA",
+    "requested": 91,
+    "broken": 1,
+    "broken_pct": 1.1,
+    "gone": 1
+   },
+   {
+    "service": "DeepWiki",
+    "requested": 89,
+    "broken": 0,
+    "broken_pct": 0.0
+   },
+   {
+    "service": "Zenodo",
+    "requested": 85,
+    "broken": 0,
+    "broken_pct": 0.0
+   },
+   {
+    "service": "docs.rs",
+    "requested": 79,
+    "broken": 0,
+    "broken_pct": 0.0
+   },
+   {
+    "service": "Codacy",
+    "requested": 74,
+    "broken": 19,
+    "broken_pct": 25.7,
+    "gone": 19
+   },
+   {
+    "service": "Discord",
+    "requested": 73,
+    "broken": 20,
+    "broken_pct": 27.4,
+    "gone": 20
+   },
+   {
+    "service": "Weblate",
+    "requested": 72,
+    "broken": 0,
+    "broken_pct": 0.0
+   },
+   {
+    "service": "Travis CI (.com)",
+    "requested": 70,
+    "broken": 16,
+    "broken_pct": 22.9,
+    "gone": 11,
+    "says-nothing": 5
+   },
+   {
+    "service": "Code Climate",
+    "requested": 67,
+    "broken": 55,
+    "broken_pct": 82.1,
+    "gone": 42,
+    "not-an-image": 13
+   },
+   {
+    "service": "David",
+    "requested": 65,
+    "broken": 65,
+    "broken_pct": 100.0,
+    "unreachable": 65
+   },
+   {
+    "service": "Maven badges (Heroku)",
+    "requested": 55,
+    "broken": 55,
+    "broken_pct": 100.0,
+    "gone": 55
+   }
+  ],
+  "hosts_where_9_in_10_fail": [
+   {
+    "host": "goreportcard.com",
+    "requested": 235,
+    "broken_pct": 100.0
+   },
+   {
+    "host": "david-dm.org",
+    "requested": 65,
+    "broken_pct": 100.0
+   },
+   {
+    "host": "maven-badges.herokuapp.com",
+    "requested": 55,
+    "broken_pct": 100.0
+   },
+   {
+    "host": "codeclimate.com",
+    "requested": 53,
+    "broken_pct": 100.0
+   },
+   {
+    "host": "secure.travis-ci.org",
+    "requested": 46,
+    "broken_pct": 100.0
+   },
+   {
+    "host": "api.bintray.com",
+    "requested": 35,
+    "broken_pct": 100.0
+   },
+   {
+    "host": "api.travis-ci.org",
+    "requested": 29,
+    "broken_pct": 100.0
+   },
+   {
+    "host": "dcbadge.vercel.app",
+    "requested": 16,
+    "broken_pct": 100.0
+   },
+   {
+    "host": "codebeat.co",
+    "requested": 16,
+    "broken_pct": 100.0
+   },
+   {
+    "host": "visitor-badge.glitch.me",
+    "requested": 13,
+    "broken_pct": 100.0
+   },
+   {
+    "host": "hits.seeyoufarm.com",
+    "requested": 12,
+    "broken_pct": 100.0
+   },
+   {
+    "host": "badges.greenkeeper.io",
+    "requested": 11,
+    "broken_pct": 100.0
+   }
+  ],
+  "what_the_empty_badges_say": [
+   [
+    "unknown",
+    427
+   ],
+   [
+    "retired",
+    235
+   ],
+   [
+    "badge not found",
+    166
+   ],
+   [
+    "retired badge",
+    74
+   ],
+   [
+    "invalid",
+    55
+   ],
+   [
+    "//github.com/badges/shields/issues/8671",
+    27
+   ],
+   [
+    "inaccessible",
+    18
+   ],
+   [
+    "not found",
+    17
+   ],
+   [
+    "repo not found",
+    12
+   ],
+   [
+    "move to snyk",
+    11
+   ],
+   [
+    "project not found",
+    10
+   ],
+   [
+    "repository or tag not found",
+    10
+   ],
+   [
+    "artifact not found",
+    9
+   ],
+   [
+    "invalid server",
+    8
+   ],
+   [
+    "no releases or repo not found",
+    8
+   ]
+  ],
+  "build_badges": {
+   "total": 5075,
+   "states": {
+    "passing": 2867,
+    "broken badge": 851,
+    "no status": 585,
+    "failing": 569,
+    "other": 203
+   },
+   "by_service": {
+    "GitHub Actions": {
+     "no status": 519,
+     "passing": 2324,
+     "broken badge": 105,
+     "failing": 468
+    },
+    "shields.io": {
+     "passing": 365,
+     "other": 26,
+     "no status": 66,
+     "broken badge": 149,
+     "failing": 67
+    },
+    "CircleCI": {
+     "other": 90,
+     "passing": 15,
+     "failing": 4,
+     "broken badge": 18
+    },
+    "Travis CI (.org)": {
+     "broken badge": 530,
+     "passing": 29,
+     "other": 38,
+     "failing": 2
+    },
+    "AppVeyor": {
+     "passing": 59,
+     "broken badge": 21,
+     "other": 11,
+     "failing": 20
+    },
+    "Travis CI (.com)": {
+     "broken badge": 16,
+     "passing": 52,
+     "failing": 1,
+     "other": 1
+    },
+    "Buildkite": {
+     "passing": 9,
+     "failing": 3,
+     "broken badge": 1
+    },
+    "GitLab": {
+     "other": 32,
+     "passing": 11,
+     "failing": 2
+    },
+    "Bitrise": {
+     "other": 5
+    },
+    "Semaphore": {
+     "failing": 2,
+     "broken badge": 3,
+     "passing": 1
+    },
+    "Cirrus CI": {
+     "broken badge": 6
+    },
+    "Azure Pipelines": {
+     "passing": 2,
+     "broken badge": 1
+    },
+    "Drone": {
+     "broken badge": 1
+    }
+   }
+  }
+ }
+}
